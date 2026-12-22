@@ -33,6 +33,9 @@ class FakeBlock {
 		return $this->block->getPosition();
 	}
 
+	/**
+	 * @return array<int, Player>
+	 */
 	public function getViewers() : array {
 		return $this->viewers;
 	}

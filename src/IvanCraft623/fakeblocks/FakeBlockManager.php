@@ -48,6 +48,7 @@ final class FakeBlockManager implements Listener {
 			throw new Exception("FakeBlock listener is already registered by another plugin.");
 		}
 		$instance = new self();
+		self::$isRegistered = true;
 		$registrant->getServer()->getPluginManager()->registerEvents($instance, $registrant);
 
 		$interceptor = SimplePacketHandler::createInterceptor($registrant, EventPriority::HIGHEST);
