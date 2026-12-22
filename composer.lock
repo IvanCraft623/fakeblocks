@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "42d316c53d0685667948646261f92272",
+    "content-hash": "d308bc5f612540bd716b6776cd9b3676",
     "packages": [
         {
             "name": "adhocore/json-comment",
@@ -92,32 +92,6 @@
             "time": "2026-12-09T09:25:01+00:00"
         },
         {
-            "name": "axolotl-pm/bedrock-data",
-            "version": "6.11.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/axolotl-pm/BedrockData.git",
-                "reference": "f02aa5bd4d07417e04e51f51ab0f21a7b6785263"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/axolotl-pm/BedrockData/zipball/f02aa5bd4d07417e04e51f51ab0f21a7b6785263",
-                "reference": "f02aa5bd4d07417e04e51f51ab0f21a7b6785263",
-                "shasum": ""
-            },
-            "type": "library",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "CC0-1.0"
-            ],
-            "description": "Blobs of data generated from Minecraft: Bedrock Edition, used by PocketMine-MP",
-            "support": {
-                "issues": "https://github.com/axolotl-pm/BedrockData/issues",
-                "source": "https://github.com/axolotl-pm/BedrockData/tree/6.11.0"
-            },
-            "time": "2026-12-09T09:46:29+00:00"
-        },
-        {
             "name": "axolotl-pm/bedrock-item-upgrade-schema",
             "version": "1.21.0",
             "source": {
@@ -142,53 +116,6 @@
                 "source": "https://github.com/axolotl-pm/BedrockItemUpgradeSchema/tree/1.21.0"
             },
             "time": "2026-12-09T09:40:57+00:00"
-        },
-        {
-            "name": "axolotl-pm/bedrock-protocol",
-            "version": "65.0.0+bedrock-1.26.70",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/axolotl-pm/BedrockProtocol.git",
-                "reference": "b524414e244d6e1cf6c5ab3006614fcf8d6d9a28"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/axolotl-pm/BedrockProtocol/zipball/b524414e244d6e1cf6c5ab3006614fcf8d6d9a28",
-                "reference": "b524414e244d6e1cf6c5ab3006614fcf8d6d9a28",
-                "shasum": ""
-            },
-            "require": {
-                "ext-encoding": "~1.0.0",
-                "ext-json": "*",
-                "php": "^8.1",
-                "pocketmine/binaryutils": "^0.2.0",
-                "pocketmine/color": "^0.2.0 || ^0.3.0",
-                "pocketmine/math": "^0.3.0 || ^0.4.0 || ^1.0.0",
-                "pocketmine/nbt": "^1.0.0",
-                "ramsey/uuid": "^4.1"
-            },
-            "require-dev": {
-                "phpstan/phpstan": "2.1.0",
-                "phpstan/phpstan-phpunit": "^2.0.0",
-                "phpstan/phpstan-strict-rules": "^2.0.0",
-                "phpunit/phpunit": "^9.5 || ^10.0 || ^11.0"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "pocketmine\\network\\mcpe\\protocol\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "LGPL-3.0"
-            ],
-            "description": "An implementation of the Minecraft: Bedrock Edition protocol in PHP",
-            "support": {
-                "issues": "https://github.com/axolotl-pm/BedrockProtocol/issues",
-                "source": "https://github.com/axolotl-pm/BedrockProtocol/tree/65.0.0+bedrock-1.26.70"
-            },
-            "time": "2026-12-09T09:59:50+00:00"
         },
         {
             "name": "axolotl-pm/nethernet",
@@ -238,104 +165,6 @@
                 "source": "https://github.com/axolotl-pm/NetherNet/tree/0.4.0"
             },
             "time": "2026-12-09T09:15:28+00:00"
-        },
-        {
-            "name": "axolotl-pm/pocketmine-mp",
-            "version": "5.53.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/axolotl-pm/PocketMine-MP.git",
-                "reference": "6f76778a7bed75ca75046d2f0c185bef1ed59ae9"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/axolotl-pm/PocketMine-MP/zipball/6f76778a7bed75ca75046d2f0c185bef1ed59ae9",
-                "reference": "6f76778a7bed75ca75046d2f0c185bef1ed59ae9",
-                "shasum": ""
-            },
-            "require": {
-                "adhocore/json-comment": "~1.2.0",
-                "axolotl-pm/bedrock-block-upgrade-schema": "~5.6.0+bedrock-1.26.70",
-                "axolotl-pm/bedrock-data": "~6.11.0+bedrock-1.26.70",
-                "axolotl-pm/bedrock-item-upgrade-schema": "~1.21.0+bedrock-1.26.70",
-                "axolotl-pm/bedrock-protocol": "~65.0.0+bedrock-1.26.70",
-                "axolotl-pm/nethernet": "^0.4.0",
-                "axolotl-pm/xoroshiro128pp": "^0.1.0",
-                "composer-runtime-api": "^2.0",
-                "ext-chunkutils2": "^0.3.1",
-                "ext-crypto": "^0.3.1",
-                "ext-ctype": "*",
-                "ext-curl": "*",
-                "ext-date": "*",
-                "ext-encoding": "~1.0.0",
-                "ext-gmp": "*",
-                "ext-hash": "*",
-                "ext-igbinary": "^3.0.1",
-                "ext-json": "*",
-                "ext-leveldb": "^0.2.1 || ^0.3.0",
-                "ext-mbstring": "*",
-                "ext-morton": "^0.1.0",
-                "ext-openssl": "*",
-                "ext-pcre": "*",
-                "ext-phar": "*",
-                "ext-pmmpthread": "^6.1.0",
-                "ext-reflection": "*",
-                "ext-simplexml": "*",
-                "ext-sockets": "*",
-                "ext-spl": "*",
-                "ext-yaml": ">=2.0.0",
-                "ext-zip": "*",
-                "ext-zlib": ">=1.2.11",
-                "netresearch/jsonmapper": "~v6.0.0",
-                "php": "^8.1",
-                "php-64bit": "*",
-                "pocketmine/binaryutils": "^0.2.1",
-                "pocketmine/callback-validator": "~1.0.4",
-                "pocketmine/color": "^0.3.0",
-                "pocketmine/errorhandler": "^0.7.0",
-                "pocketmine/log": "^0.4.0",
-                "pocketmine/math": "~1.0.0",
-                "pocketmine/nbt": "~1.2.0",
-                "pocketmine/raklib": "~1.2.0",
-                "pocketmine/raklib-ipc": "~1.0.0",
-                "pocketmine/snooze": "^0.5.0",
-                "ramsey/uuid": "~4.10.0",
-                "symfony/filesystem": "~6.4.0"
-            },
-            "replace": {
-                "pocketmine/pocketmine-mp": "*",
-                "symfony/polyfill-ctype": "*",
-                "symfony/polyfill-mbstring": "*"
-            },
-            "require-dev": {
-                "phpstan/phpstan": "2.3.7",
-                "phpstan/phpstan-phpunit": "^2.0.0",
-                "phpstan/phpstan-strict-rules": "^2.0.0",
-                "phpunit/phpunit": "^10.5.24"
-            },
-            "type": "project",
-            "autoload": {
-                "files": [
-                    "src/CoreConstants.php"
-                ],
-                "psr-4": {
-                    "pocketmine\\": [
-                        "src/",
-                        "generated/"
-                    ]
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "LGPL-3.0"
-            ],
-            "description": "A server software for Minecraft: Bedrock Edition written in PHP",
-            "homepage": "https://pmmp.io",
-            "support": {
-                "issues": "https://github.com/axolotl-pm/PocketMine-MP/issues",
-                "source": "https://github.com/axolotl-pm/PocketMine-MP/tree/5.53.0"
-            },
-            "time": "2026-12-09T10:39:05+00:00"
         },
         {
             "name": "axolotl-pm/xoroshiro128pp",
@@ -441,21 +270,26 @@
         },
         {
             "name": "muqsit/simple-packet-handler",
-            "version": "0.1.6",
+            "version": "dev-pm5",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Muqsit/SimplePacketHandler.git",
-                "reference": "4e7b399c61f2def3c088ecde96e15d1f9858914f"
+                "url": "https://github.com/EnderGamesMCBE/SimplePacketHandler.git",
+                "reference": "5a1b288d41cf4ac273fd6a18ca624fffffd7699c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Muqsit/SimplePacketHandler/zipball/4e7b399c61f2def3c088ecde96e15d1f9858914f",
-                "reference": "4e7b399c61f2def3c088ecde96e15d1f9858914f",
+                "url": "https://api.github.com/repos/EnderGamesMCBE/SimplePacketHandler/zipball/5a1b288d41cf4ac273fd6a18ca624fffffd7699c",
+                "reference": "5a1b288d41cf4ac273fd6a18ca624fffffd7699c",
                 "shasum": ""
             },
             "require": {
                 "pocketmine/pocketmine-mp": "^5.0.0"
             },
+            "require-dev": {
+                "nethergamesmc/pocketmine-mp": "dev-stable",
+                "phpstan/phpstan": "^2.1"
+            },
+            "default-branch": true,
             "type": "library",
             "extra": {
                 "virion": {
@@ -468,7 +302,6 @@
                     "src"
                 ]
             },
-            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "GPL-3.0"
             ],
@@ -480,10 +313,214 @@
             ],
             "description": "Handle specific data packets (virion for PMMP API 4.0.0)",
             "support": {
-                "issues": "https://github.com/Muqsit/SimplePacketHandler/issues",
-                "source": "https://github.com/Muqsit/SimplePacketHandler/tree/0.1.6"
+                "source": "https://github.com/EnderGamesMCBE/SimplePacketHandler/tree/pm5"
             },
-            "time": "2026-02-17T11:40:38+00:00"
+            "time": "2026-12-16T04:01:10+00:00"
+        },
+        {
+            "name": "nethergamesmc/bedrock-data",
+            "version": "dev-master",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/NetherGamesMC/BedrockData.git",
+                "reference": "8fd1fbcd595334cc46d6ec070fee12b5ec42da26"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/NetherGamesMC/BedrockData/zipball/8fd1fbcd595334cc46d6ec070fee12b5ec42da26",
+                "reference": "8fd1fbcd595334cc46d6ec070fee12b5ec42da26",
+                "shasum": ""
+            },
+            "default-branch": true,
+            "type": "library",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "CC0-1.0"
+            ],
+            "description": "Blobs of data generated from Minecraft: Bedrock Edition, used by PocketMine-MP",
+            "support": {
+                "source": "https://github.com/NetherGamesMC/BedrockData/tree/master"
+            },
+            "time": "2026-12-09T21:37:08+00:00"
+        },
+        {
+            "name": "nethergamesmc/bedrock-protocol",
+            "version": "dev-master",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/NetherGamesMC/BedrockProtocol.git",
+                "reference": "2690898b2ec02c904f28e1d9b4158defbb1cc13c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/NetherGamesMC/BedrockProtocol/zipball/2690898b2ec02c904f28e1d9b4158defbb1cc13c",
+                "reference": "2690898b2ec02c904f28e1d9b4158defbb1cc13c",
+                "shasum": ""
+            },
+            "require": {
+                "ext-encoding": "~1.0.0",
+                "ext-json": "*",
+                "php": "^8.1",
+                "pocketmine/binaryutils": "^0.2.0",
+                "pocketmine/color": "^0.2.0 || ^0.3.0",
+                "pocketmine/math": "^0.3.0 || ^0.4.0 || ^1.0.0",
+                "pocketmine/nbt": "^1.0.0",
+                "ramsey/uuid": "^4.1"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "2.1.0",
+                "phpstan/phpstan-phpunit": "^2.0.0",
+                "phpstan/phpstan-strict-rules": "^2.0.0",
+                "phpunit/phpunit": "^9.5 || ^10.0 || ^11.0"
+            },
+            "default-branch": true,
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "pocketmine\\network\\mcpe\\protocol\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0"
+            ],
+            "description": "An implementation of the Minecraft: Bedrock Edition protocol in PHP",
+            "support": {
+                "source": "https://github.com/NetherGamesMC/BedrockProtocol/tree/master"
+            },
+            "time": "2026-12-09T11:26:12+00:00"
+        },
+        {
+            "name": "nethergamesmc/pocketmine-mp",
+            "version": "dev-stable",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/NetherGamesMC/PocketMine-MP.git",
+                "reference": "5ad72fa2195772e30a386583ab406b2f80c72e58"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/NetherGamesMC/PocketMine-MP/zipball/5ad72fa2195772e30a386583ab406b2f80c72e58",
+                "reference": "5ad72fa2195772e30a386583ab406b2f80c72e58",
+                "shasum": ""
+            },
+            "require": {
+                "adhocore/json-comment": "~1.2.0",
+                "axolotl-pm/bedrock-block-upgrade-schema": "~5.6.0+bedrock-1.26.70",
+                "axolotl-pm/bedrock-item-upgrade-schema": "~1.21.0+bedrock-1.26.70",
+                "axolotl-pm/nethernet": "^0.4.0",
+                "axolotl-pm/xoroshiro128pp": "^0.1.0",
+                "composer-runtime-api": "^2.0",
+                "ext-chunkutils2": "^0.3.1",
+                "ext-crypto": "^0.3.1",
+                "ext-ctype": "*",
+                "ext-curl": "*",
+                "ext-date": "*",
+                "ext-encoding": "~1.0.0",
+                "ext-gmp": "*",
+                "ext-hash": "*",
+                "ext-igbinary": "^3.0.1",
+                "ext-json": "*",
+                "ext-leveldb": "^0.2.1 || ^0.3.0",
+                "ext-mbstring": "*",
+                "ext-morton": "^0.1.0",
+                "ext-openssl": "*",
+                "ext-pcre": "*",
+                "ext-phar": "*",
+                "ext-pmmpthread": "^6.1.0",
+                "ext-reflection": "*",
+                "ext-simplexml": "*",
+                "ext-sockets": "*",
+                "ext-spl": "*",
+                "ext-yaml": ">=2.0.0",
+                "ext-zip": "*",
+                "ext-zlib": ">=1.2.11",
+                "nethergamesmc/bedrock-data": "dev-master",
+                "nethergamesmc/bedrock-protocol": "dev-master",
+                "netresearch/jsonmapper": "~v6.0.0",
+                "php": "^8.1",
+                "php-64bit": "*",
+                "pocketmine/binaryutils": "^0.2.1",
+                "pocketmine/callback-validator": "~1.0.4",
+                "pocketmine/color": "^0.3.0",
+                "pocketmine/errorhandler": "^0.7.0",
+                "pocketmine/log": "^0.4.0",
+                "pocketmine/math": "~1.0.0",
+                "pocketmine/nbt": "~1.2.0",
+                "pocketmine/raklib": "~1.2.0",
+                "pocketmine/raklib-ipc": "~1.0.0",
+                "pocketmine/snooze": "^0.5.0",
+                "ramsey/uuid": "~4.10.0",
+                "symfony/filesystem": "~6.4.0"
+            },
+            "replace": {
+                "pocketmine/pocketmine-mp": "*",
+                "symfony/polyfill-ctype": "*",
+                "symfony/polyfill-mbstring": "*"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "2.3.7",
+                "phpstan/phpstan-phpunit": "^2.0.0",
+                "phpstan/phpstan-strict-rules": "^2.0.0",
+                "phpunit/phpunit": "^10.5.24"
+            },
+            "default-branch": true,
+            "type": "project",
+            "autoload": {
+                "psr-4": {
+                    "pocketmine\\": [
+                        "src/",
+                        "generated/"
+                    ]
+                },
+                "files": [
+                    "src/CoreConstants.php"
+                ]
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "pocketmine\\": "tests/phpunit/",
+                    "pocketmine\\phpstan\\rules\\": "tests/phpstan/rules"
+                }
+            },
+            "scripts": {
+                "make-devtools": [
+                    "@php -dphar.readonly=0 tests/plugins/DevTools/src/ConsoleScript.php --make ./ --relative tests/plugins/DevTools --out plugins/DevTools.phar"
+                ],
+                "make-server": [
+                    "@composer install --no-dev --classmap-authoritative --ignore-platform-reqs",
+                    "@php -dphar.readonly=0 build/server-phar.php"
+                ],
+                "update-codegen": [
+                    "@php build/codegen/bedrockdata-path-consts.php",
+                    "@php build/codegen/biome-ids.php",
+                    "@php build/codegen/block-serializer-consts.php vendor/nethergamesmc/bedrock-data/canonical_block_states.nbt",
+                    "@php build/codegen/item-type-names.php vendor/nethergamesmc/bedrock-data/required_item_list.json",
+                    "@php build/codegen/known-translation-apis.php",
+                    "@php build/codegen/pocketmine-yml-property-consts.php",
+                    "@php build/codegen/registry-interface.php src generated"
+                ]
+            },
+            "license": [
+                "LGPL-3.0"
+            ],
+            "description": "A server software for Minecraft: Bedrock Edition written in PHP",
+            "homepage": "https://pmmp.io",
+            "support": {
+                "source": "https://github.com/NetherGamesMC/PocketMine-MP/tree/stable",
+                "issues": "https://github.com/NetherGamesMC/PocketMine-MP/issues"
+            },
+            "funding": [
+                {
+                    "type": "patreon",
+                    "url": "https://www.patreon.com/pocketminemp"
+                },
+                {
+                    "type": "custom",
+                    "url": "https://github.com/pmmp/PocketMine-MP#donate"
+                }
+            ],
+            "time": "2026-12-10T01:54:09+00:00"
         },
         {
             "name": "netresearch/jsonmapper",
@@ -1258,7 +1295,10 @@
     ],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {},
+    "stability-flags": {
+        "muqsit/simple-packet-handler": 20,
+        "nethergamesmc/pocketmine-mp": 20
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {},

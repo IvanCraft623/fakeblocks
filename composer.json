@@ -5,12 +5,22 @@
     "license": "Apache-2.0",
     "require-dev": {
         "php": "^8.2",
-        "axolotl-pm/pocketmine-mp": "^5.51.2",
+        "nethergamesmc/pocketmine-mp": "dev-stable",
         "phpstan/phpstan": "^2.1"
     },
     "require": {
-        "muqsit/simple-packet-handler": "^0.1.6"
+        "muqsit/simple-packet-handler": "dev-pm5"
     },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/NetherGamesMC/PocketMine-MP.git"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/EnderGamesMCBE/SimplePacketHandler.git"
+        }
+    ],
     "minimum-stability": "dev",
     "prefer-stable": true,
     "autoload": {
